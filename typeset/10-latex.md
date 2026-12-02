@@ -1,6 +1,6 @@
 # 出力規定：LaTeX / LaTeX
 
-RS1 の文書を LaTeX で組むときの規定。テンプレートの全文は `typeset/13-latex-source.md`、出力見本は `templates/rs1-report-sample.pdf`。ファイル一式（rs1-templates.zip）は別に配布する。学科・学会の指定クラスがあるときはそちらを使い、この規定は指定のない部分だけに当てる。
+RS1 の文書を LaTeX で組むときの規定。テンプレートの全文は `typeset/13-latex-source.md`、出力見本は `templates/latex/rs1-report-sample.pdf`。ファイル一式は `templates/latex/`。学科・学会の指定クラスがあるときはそちらを使い、この規定は指定のない部分だけに当てる。
 
 ## 1　エンジンとクラス
 
@@ -43,7 +43,7 @@ RS1 の文書を LaTeX で組むときの規定。テンプレートの全文は
 - 表の説明は `\caption` を表の上に、図の説明は図の下に書く（`rs1.sty` が位置を固定）。
 - 表は `booktabs` の三線表（`\toprule`・`\midrule`・`\bottomrule`）。縦罫（`|`）は使わない。数値列は `siunitx` の `S` 列で小数点をそろえる。
 - 図は PDF（ベクター）を `\includegraphics` で入れる。写真など画像は 300 dpi 以上の PNG・JPEG。
-- 系列の色は `rs1chart1`〜`rs1chart4` を使い、マーカーと線種も変える（README「グラフの色」）。
+- 系列の色は `rs1chart1`–`rs1chart4` を使い、マーカーと線種も変える（README「グラフの色」）。
 - 独立した式は `equation`、番号は `\label` と `\eqref` で参照する。式の直後に「ここで、…」で記号を説明する。
 - 数値と単位は `\qty{12.3}{mg/L}`、単位だけは `\si{mS/m}` で書く（間のスペースが自動でそろう）。
 - イオンの価数は `Ca\textsuperscript{2+}`、化学式が多いときは `mhchem` の `\ce{Ca^2+}`。

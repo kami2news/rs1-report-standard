@@ -1,0 +1,54 @@
+\DocumentMetadata{pdfstandard=a-2b, lang=ja-JP}
+\documentclass[lualatex, paper=a4paper, fontsize=10.5pt, jafontsize=10.5pt,
+  baselineskip=19.5pt, line_length=160mm, head_space=25mm, foot_space=25mm]{jlreq}
+\usepackage{rs1}
+\addbibresource{good_a.bib}
+\hypersetup{pdftitle={河川水の電気伝導度とカルシウムイオン濃度の関係}, pdfauthor={神谷 彩月}, pdfsubject={実験レポート}}
+\course{環境化学実験　実験レポート}
+\submitted{2026年11月16日（月）}
+\student{24xx000　神谷 彩月}
+\conditions{実験日：2026年10月14日（水）\qquad 天候：晴れ\qquad 気温：20 ℃\qquad 湿度：50 \%}
+
+\begin{document}
+\rsonetitleblock{河川水の電気伝導度とカルシウムイオン濃度の関係}
+
+\section{目的}
+河川水の電気伝導度と Ca\textsuperscript{2+} 濃度の関係を調べ、電気伝導度から Ca\textsuperscript{2+} 濃度を見積もれるかを確かめる。
+
+\section{原理・背景}
+電気伝導度は溶存イオンの総量に比例して大きくなる~\cite{yamada2020}。濃度は式~\eqref{eq:conc} で求めた。
+\begin{equation}
+  C = \frac{A - b}{a} \label{eq:conc}
+\end{equation}
+ここで、$C$ は濃度 (\si{mg/L})、$A$ は吸光度、$a$ は検量線の傾き、$b$ は切片である。
+
+\section{試料・装置・方法}
+\subsection{試料}
+2026年10月14日に、地点 A と地点 B で表層水を \qty{500}{mL} ずつ採取した。
+\subsection{手順}
+試料を \qty{0.45}{\micro\metre} のフィルターでろ過し、\qty{25}{\celsius} で電気伝導度を測定した。
+
+\section{結果}
+各地点の測定値を表~\ref{tab:water} に示す。
+
+\begin{table}[htbp]
+  \centering
+  \caption{各地点の水質測定値（2026年10月14日採水、$n = 3$ の平均）}\label{tab:water}
+  \begin{tabular}{l S[table-format=1.1] S[table-format=2.1] S[table-format=2.1]}
+    \toprule
+    地点 & {pH} & {電気伝導度 (\si{mS/m})} & {Ca\textsuperscript{2+} (\si{mg/L})} \\
+    \midrule
+    A & 7.3 & 14.2 & 17.8 \\
+    B & 7.6 & 24.9 & 31.5 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{考察}
+表~\ref{tab:water} のとおり、電気伝導度の大きい地点 B ほど Ca\textsuperscript{2+} 濃度も高かった。地点 B の高い値は、流域の地質の違いによると考えられる~\cite{mlit2025}。
+
+\section{結論}
+電気伝導度と Ca\textsuperscript{2+} 濃度は同じ向きに変化し、電気伝導度から Ca\textsuperscript{2+} 濃度をおおまかに見積もれる見込みが得られた。
+
+\printbibliography[title=参考文献]
+\end{document}

@@ -1,12 +1,12 @@
 # LaTeX テンプレートのソース / LaTeX template source
 
-`10-latex.md` の規定どおりに設定したテンプレートの全文。ファイルとして使うときは、それぞれを `rs1.sty`・`rs1-report.tex`・`refs.bib` の名前で同じフォルダに保存し、`latexmk -lualatex rs1-report` でコンパイルする。出力見本は `templates/rs1-report-sample.pdf`。
+`10-latex.md` の規定どおりに設定したテンプレートの全文。ファイルとして使うときは、それぞれを `rs1.sty`・`rs1-report.tex`・`refs.bib` の名前で同じフォルダに保存し、`latexmk -lualatex rs1-report` でコンパイルする。出力見本は `templates/latex/rs1-report-sample.pdf`。
 
 ## rs1.sty
 
 ```latex
 % rs1.sty — RS1 研究レポート標準の LaTeX 設定
-% 使い方：jlreq（LuaLaTeX）で \usepackage{rs1}。詳しくは project/output/latex.md
+% 使い方：jlreq（LuaLaTeX）で \usepackage{rs1}。詳しくは typeset/10-latex.md
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesPackage{rs1}[2026/11/16 v1.0 RS1 research report standard]
 
@@ -122,7 +122,7 @@
 \DeclareFieldFormat{rsoneurl}{\href{#1}{\detokenize{#1}}}
 \DefineBibliographyStrings{english}{page={},pages={}}
 
-% ---- 表題ブロック：右上に講義名・提出日・氏名、中央に表題、その下に条件を 1〜2 行
+% ---- 表題ブロック：右上に講義名・提出日・氏名、中央に表題、その下に条件を 1–2 行
 \newcommand{\rsone@course}{}
 \newcommand{\rsone@submitted}{}
 \newcommand{\rsone@student}{}
@@ -190,7 +190,7 @@
 % 要旨は授業のレポートでは付けない。指示があるときだけ、次の 4 行の % を外して使う。
 % \begin{rsabstract}
 % （要旨。本文を書き終えてから最後に書く。200 字以内。）
-% \keywords{（キーワード 3〜5 語）}
+% \keywords{（キーワード 3–5 語）}
 % \end{rsabstract}
 
 \section{目的}

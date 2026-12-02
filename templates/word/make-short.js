@@ -9,6 +9,7 @@ const doc=new Document({features:{updateFields:true},creator:"RS1",title:"RS1 �
   heading1:{run:{font:F,size:21,bold:true,color:INK},paragraph:{spacing:{before:240,after:0},keepNext:true,keepLines:true}}},
   paragraphStyles:[{id:"RS1Head",name:"RS1 簡易ヘッダー",basedOn:"Normal",quickFormat:true,run:{size:18,color:MUTED},paragraph:{snapToGrid:false,alignment:AlignmentType.RIGHT,border:{bottom:{style:BorderStyle.SINGLE,size:6,color:LS,space:4}}}},
    {id:"RS1Reference",name:"RS1 参考文献",basedOn:"Normal",quickFormat:true,run:{size:18},paragraph:{snapToGrid:false,indent:{left:567,hanging:567}}},
+   {id:"Caption",name:"caption",basedOn:"Normal",next:"Normal",quickFormat:true,run:{size:18,color:MUTED},paragraph:{snapToGrid:false,alignment:AlignmentType.CENTER,spacing:{before:120,after:120}}},
    {id:"RS1Count",name:"RS1 総文字数",basedOn:"Normal",quickFormat:true,run:{size:18,color:MUTED},paragraph:{snapToGrid:false,alignment:AlignmentType.RIGHT}}]},
  sections:[{properties:{page:{size:{width:11906,height:16838},margin:{top:1417,bottom:1417,left:1417,right:1417,header:709,footer:709}},
    grid:{type:DocumentGridType.LINES_AND_CHARS,linePitch:467,charSpace:3440}},

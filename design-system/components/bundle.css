@@ -5,7 +5,7 @@
 .rp-doc :focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
 .rp-doc p{margin:0 0 var(--space-3)}
 
-/* TitleBlock：右上に講義名・提出日・氏名、中央に表題、条件は 1〜2 行で。色・枠は使わない */
+/* TitleBlock：右上に講義名・提出日・氏名、中央に表題、条件は 1–2 行で。色・枠は使わない */
 .rp-titleblock{padding-bottom:var(--space-3);border-bottom:1px solid var(--line-strong)}
 .rp-titlehead{margin:0 0 var(--space-6);text-align:right}
 .rp-titlehead p{margin:0}

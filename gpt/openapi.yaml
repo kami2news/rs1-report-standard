@@ -2,7 +2,7 @@ openapi: 3.1.0
 info:
   title: RS1 規定の読み込み
   description: GitHub に置いた RS1（研究レポート標準）の規定ファイルを読む。
-  version: 1.0.0
+  version: 1.1.0
 servers:
   - url: https://raw.githubusercontent.com/kami2news/rs1-report-standard/main
 paths:
@@ -11,9 +11,10 @@ paths:
       operationId: getRs1File
       summary: RS1 の規定ファイルを 1 つ取得する
       description: >-
-        folder は rules・patterns・typeset のどれか。file はファイル名。
+        folder は ai・rules・patterns・typeset・tools のどれか。file はファイル名。
+        ai/README.md（AI が文書を作るときの手順。最初に読む）、tools/README.md（自動チェック）、
         rules/README.md（共通ルール）、patterns/00-chooser.md（パターンの選び方）、
-        patterns/01-experiment.md〜08-short-report.md（パターン A〜H）、
+        patterns/01-experiment.md–08-short-report.md（パターン A–H）、
         typeset/00-environment.md（環境差）、10-latex.md、11-docx.md、12-pdf.md、13-latex-source.md。
       parameters:
         - name: folder
@@ -21,7 +22,7 @@ paths:
           required: true
           schema:
             type: string
-            enum: [rules, patterns, typeset]
+            enum: [ai, rules, patterns, typeset, tools]
         - name: file
           in: path
           required: true
